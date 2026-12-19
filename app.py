@@ -10,13 +10,13 @@ from datetime import datetime
 # ==========================================
 
 st.set_page_config(
-    page_title="AI Stock Research Assistant",
+    page_title="STERLING",
     page_icon="📈",
     layout="wide"
 )
 
-st.title("📈 AI Stock Research Assistant")
-st.caption("Professional Financial Research Dashboard")
+st.title("STERLING")
+st.caption("Intelligence Behind Every Investment.")
 
 # ==========================================
 # HELPER FUNCTIONS
